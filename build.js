@@ -4,7 +4,7 @@ import path from 'path'
 
 const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'))
 const MOD_ID = 'otter.client'
-const JS_FILENAME = `${MOD_ID}.js` // -> "otter.client.js"
+const JS_FILENAME = 'mainUnstable.js' //`${MOD_ID}.js` // -> "otter.client.js"
 const USER_FILENAME = `${MOD_ID}.user.js` // -> "otter.client.user.js"
 
 const meta = `// ==UserScript==
