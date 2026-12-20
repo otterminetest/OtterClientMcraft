@@ -1,6 +1,8 @@
 # OtterClient v1.1.2
 
-Meteor-style ClickGUI for [mcraft.fun](https://mcraft.fun)
+Source code for meteor-style ClickGUI for [mcraft.fun](https://mcraft.fun)
+
+The built version is published here: https://greasyfork.org/en/scripts/608365-otterclient
 
 <p align="center">
   <img src="https://greasyfork.s3.us-east-2.amazonaws.com/ajqms1qtbzo8f20xa390u1scqi2b" alt="OtterClient Preview 1" width="49%" />
