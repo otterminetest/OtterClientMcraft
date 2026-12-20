@@ -1,0 +1,13 @@
+{
+  "name": "otter.client",
+  "version": "1.1.2",
+  "description": "OtterClient - Best ClickGUI Client for mcraft.fun!",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
